@@ -1,9 +1,3 @@
-![Yasin Latif: Princeton economics major, minors in Finance, Computer Science and OQDS, hedge fund research](profile-banner.svg?v=2026-12-11)
-
-[LinkedIn](https://www.linkedin.com/in/yasinlatif/) · [Email](mailto:yasinlatif22@gmail.com)
-
-## Projects
-
 <table>
 <tr>
 <td width="80" align="center"><img src="assets/icons/brain-zoo.svg" width="56" alt=""></td>
