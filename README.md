@@ -1,4 +1,4 @@
-![Yasin Latif: Princeton economics major, minors in Finance, Computer Science and OQDS, hedge fund research](profile-banner.svg)
+![Yasin Latif: Princeton economics major, minors in Finance, Computer Science and OQDS, hedge fund research](profile-banner.svg?v=2026-12-11)
 
 Princeton '29 economics major with minors in Finance, Computer Science and Optimization & Quantitative Decision Science (OQDS). I build research projects that test investing ideas the way a hedge fund would: valuation, event studies and trading rules, each checked against a fair baseline and written up with what did not work.
 
