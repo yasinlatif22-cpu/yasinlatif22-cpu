@@ -1,7 +1,5 @@
 ![Yasin Latif: Princeton economics major, minors in Finance, Computer Science and OQDS, hedge fund research](profile-banner.svg?v=2026-12-11)
 
-Princeton '29 economics major with minors in Finance, Computer Science and Optimization & Quantitative Decision Science (OQDS). I build research projects that test investing ideas the way a hedge fund would: valuation, event studies and trading rules, each checked against a fair baseline and written up with what did not work.
-
 [LinkedIn](https://www.linkedin.com/in/yasinlatif/) · [Email](mailto:yasinlatif22@gmail.com)
 
 ## Projects
@@ -36,12 +34,3 @@ Princeton '29 economics major with minors in Finance, Computer Science and Optim
 <td><a href="https://github.com/yasinlatif22-cpu/nba-forecasting"><b>NBA Forecasting</b></a><br>Walk-forward preseason win forecasts: 7.79 wins mean absolute error against 8.45 for a naive last-season baseline. The 2026-27 forecast is frozen and unscored until the season ends.</td>
 </tr>
 </table>
-
-## Experience
-
-- **SL5D Trading** · Trading intern, Summer 2026. Boutique firm trading a closed group of investors' capital in US equities (swing, day and position trading).
-- **Veloce Capital** · Private equity intern, Aug&ndash;Sep 2026. Real estate private equity focused on multifamily acquisitions.
-
-## Toolkit
-
-Python (pandas, NumPy, SciPy, statsmodels, matplotlib) · Excel modeling · SQL · WRDS (CRSP, Compustat) · SEC EDGAR · Git
