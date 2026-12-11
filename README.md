@@ -1,6 +1,6 @@
-![Yasin Latif, equity research and valuation](profile-banner.svg)
+![Yasin Latif: Princeton economics major, minors in Finance, Computer Science and OQDS, hedge fund research](profile-banner.svg)
 
-Princeton economics student focused on equity research, valuation, and empirical analysis.
+Princeton '29 economics major with minors in Finance, Computer Science and Optimization & Quantitative Decision Science (OQDS). I build research projects that test investing ideas the way a hedge fund would: valuation, event studies and trading rules, each checked against a fair baseline and written up with what did not work.
 
 [LinkedIn](https://www.linkedin.com/in/yasinlatif/) · [Email](mailto:yasinlatif22@gmail.com)
 
@@ -8,12 +8,16 @@ Princeton economics student focused on equity research, valuation, and empirical
 
 <table>
 <tr>
+<td width="80" align="center"><img src="assets/icons/brain-zoo.svg" width="56" alt=""></td>
+<td><a href="https://github.com/yasinlatif22-cpu/brain-zoo"><b>Brain Zoo</b></a><br>Can an animal's real wiring trade Visa against Mastercard? Ran the connectomes of a worm, a fruit fly larva and a human as trading models, each against hundreds of fake brains. Real wiring beats 0.5%, 80% and 92% of its fakes; none clears the 95% bar for evidence yet. Open project.</td>
+</tr>
+<tr>
 <td width="80" align="center"><img src="assets/icons/pqt-trading.svg" width="56" alt=""></td>
-<td><a href="https://github.com/yasinlatif22-cpu/pqt-trading-competition"><b>PQT Trading Competition (3rd place)</b></a><br>Finished 3rd of the field with $73,234.06 in simulated P&amp;L as a three-person team. A replay-tuned market maker was picked off in round 1; the round 2 rebuild produced about 98% of the score. Includes a fill-level audit of what the backtester can and cannot tell you.</td>
+<td><a href="https://github.com/yasinlatif22-cpu/pqt-trading-competition"><b>PQT Trading Competition (3rd of 60 teams)</b></a><br>Placed 3rd of 60 teams with $73,234 in simulated P&amp;L as a three-person team. A replay-tuned market maker was picked off in round 1; the round 2 rebuild produced about 98% of the score. Includes a fill-level audit of what the backtester can and cannot tell you.</td>
 </tr>
 <tr>
 <td width="80" align="center"><img src="assets/icons/financial-models.svg" width="56" alt=""></td>
-<td><a href="https://github.com/yasinlatif22-cpu/financial-models"><b>Visa DCF and Reverse DCF</b></a><br>At $359.33 Visa needs about 3.7% terminal growth versus the 3.0% modeled. The base case is $319.36 (-11.1%), but a 2-year beta of 0.42 instead of 0.80 flips it to $443.43.</td>
+<td><a href="https://github.com/yasinlatif22-cpu/financial-models"><b>Visa DCF and Reverse DCF</b></a><br>Base case $319.36 against $359.33 on the valuation date (-11.1%); the price needs about 3.7% terminal growth versus 3.0% modeled. A check against 38 analysts' estimates found the gap is the discount rate, not revenue: the market price implies a WACC near 7.1% versus 8.5% modeled.</td>
 </tr>
 <tr>
 <td width="80" align="center"><img src="assets/icons/vma-pairs.svg" width="56" alt=""></td>
@@ -32,3 +36,12 @@ Princeton economics student focused on equity research, valuation, and empirical
 <td><a href="https://github.com/yasinlatif22-cpu/nba-forecasting"><b>NBA Forecasting</b></a><br>Walk-forward preseason win forecasts: 7.79 wins mean absolute error against 8.45 for a naive last-season baseline. The 2026-27 forecast is frozen and unscored until the season ends.</td>
 </tr>
 </table>
+
+## Experience
+
+- **SL5D Trading** · Trading intern, Summer 2026. Boutique firm trading a closed group of investors' capital in US equities (swing, day and position trading).
+- **Veloce Capital** · Private equity intern, Aug&ndash;Sep 2026. Real estate private equity focused on multifamily acquisitions.
+
+## Toolkit
+
+Python (pandas, NumPy, SciPy, statsmodels, matplotlib) · Excel modeling · SQL · WRDS (CRSP, Compustat) · SEC EDGAR · Git
