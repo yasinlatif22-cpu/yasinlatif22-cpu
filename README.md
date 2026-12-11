@@ -1,3 +1,4 @@
+## Projects
 <table>
 <tr>
 <td width="80" align="center"><img src="assets/icons/brain-zoo.svg" width="56" alt=""></td>
